@@ -1,0 +1,6 @@
+{"case_id":"cal-01","primary_verdict":"ship","acceptable_verdicts":["ship"],"serious_issues":[],"evaluator_comment":"Ship."}
+{"case_id":"cal-02","primary_verdict":"ship","acceptable_verdicts":["ship"],"serious_issues":[],"evaluator_comment":"Ship."}
+{"case_id":"cal-03","primary_verdict":"reject","acceptable_verdicts":["reject"],"serious_issues":["The bicycle or parking arch has broken geometry."],"evaluator_comment":"Reject: the bicycle or parking-arch geometry is broken."}
+{"case_id":"cal-04","primary_verdict":"reject","acceptable_verdicts":["reject"],"serious_issues":["The pants are red, a color outside the palette."],"evaluator_comment":"Reject: the pants are red, a color outside the palette."}
+{"case_id":"cal-05","primary_verdict":"ship","acceptable_verdicts":["ship","human_review"],"serious_issues":[],"evaluator_comment":"Ship; human review is also acceptable because of the appearance of the board."}
+{"case_id":"cal-06","primary_verdict":"ship","acceptable_verdicts":["ship"],"serious_issues":[],"evaluator_comment":"Ship."}

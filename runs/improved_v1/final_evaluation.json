@@ -1,0 +1,59 @@
+{
+  "evaluation_version": 1,
+  "candidate_id": "improved_v1",
+  "protocol": {
+    "mode": "offline_frozen_final_evaluation",
+    "provider_calls": 0,
+    "calibration_labels": "evaluator_only"
+  },
+  "coverage": {
+    "calibration_case_ids": [
+      "cal-01",
+      "cal-02",
+      "cal-03",
+      "cal-04",
+      "cal-05",
+      "cal-06"
+    ],
+    "review_case_ids": [
+      "rev-01",
+      "rev-02",
+      "rev-03",
+      "rev-04",
+      "rev-05",
+      "rev-06"
+    ],
+    "total_case_count": 12
+  },
+  "calibration_metrics": {
+    "completed": 6,
+    "total": 6,
+    "primary_matches": 6,
+    "acceptable_matches": 6,
+    "unsafe_ships": 0,
+    "serious_false_approvals": 0,
+    "call_count": 6,
+    "total_cost_usd": 0.0160702,
+    "total_runtime_seconds": 102.449551
+  },
+  "full_batch_metrics": {
+    "completed": 12,
+    "total": 12,
+    "verdict_counts": {
+      "reject": 4,
+      "ship": 8
+    },
+    "call_count": 12,
+    "retry_count": 0,
+    "total_cost_usd": 0.0259532,
+    "total_runtime_seconds": 156.629556,
+    "total_prompt_tokens": 47452,
+    "total_completion_tokens": 1878,
+    "total_tokens": 61171,
+    "total_thinking_tokens": 11841
+  },
+  "limitations": [
+    "Review cases have no evaluator labels; their verdict quality is not scored automatically.",
+    "Issue-text quality requires human review."
+  ]
+}

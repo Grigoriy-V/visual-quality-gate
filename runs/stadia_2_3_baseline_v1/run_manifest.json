@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "run_id": "stadia_2_3",
+  "provenance": "captured_at_run_start",
+  "provider": "cometapi-gemini",
+  "model": "gemini-3.1-flash-lite-preview",
+  "settings": {
+    "endpoint_format": "gemini_native_generate_content",
+    "temperature": 0.0,
+    "thinking_level": "LOW",
+    "timeout_seconds": 60.0,
+    "input_usd_per_million": 0.2,
+    "output_usd_per_million": 1.2
+  },
+  "hashes": {
+    "guide_sha256": "ae7d8b5c9bcb4535242cf9b8fed28f26495a8523422e8c296f5a30dc3e464009",
+    "review_schema_sha256": "2acca70eac89639563807b96a80f21da03732f830e0f4195fcece3c725d4d388",
+    "config_sha256": "debb7bbdbaa333c5c510d5b3d923aa9a25251ac617f1d520839b4e0d0984780a"
+  },
+  "config_snapshot": "run_config.json",
+  "artifacts": [
+    "reviews.jsonl",
+    "raw_responses.jsonl",
+    "attempts.jsonl",
+    "run_config.json"
+  ],
+  "selection": {
+    "case_count": 6,
+    "call_count": 6,
+    "retry_count": 0
+  }
+}

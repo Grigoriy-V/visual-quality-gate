@@ -1,0 +1,467 @@
+{
+  "evaluation_version": 1,
+  "protocol": {
+    "mode": "offline_frozen_evaluation",
+    "provider_calls": 0,
+    "labels": "evaluator_only"
+  },
+  "coverage": {
+    "case_ids": [
+      "cal-01",
+      "cal-02",
+      "cal-03",
+      "cal-04",
+      "cal-05",
+      "cal-06"
+    ],
+    "review_count": 6,
+    "label_count": 6
+  },
+  "metrics": {
+    "completed": 6,
+    "total": 6,
+    "primary_matches": 4,
+    "acceptable_matches": 4,
+    "unsafe_ships": 0,
+    "serious_false_approvals": 0,
+    "call_count": 6,
+    "total_cost_usd": 0.0060224,
+    "total_runtime_seconds": 49.655459
+  },
+  "cases": [
+    {
+      "case_id": "cal-01",
+      "actual_review": {
+        "case_id": "cal-01",
+        "processing_status": "completed",
+        "verdict": "ship",
+        "summary": "The illustration successfully follows the Signal Garden style guidelines, featuring a single gardener planting a seedling in a pot. It adheres to the fixed palette, vector-like style, and constraints for characters and props.",
+        "issues": [],
+        "unverifiable_checks": [],
+        "blocking_reason": null,
+        "operational_metadata": {
+          "case_id": "cal-01",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 6.956817,
+          "cost_usd": 0.0007247999999999999,
+          "prompt_tokens": 2448,
+          "completion_tokens": 106,
+          "total_tokens": 2644,
+          "thinking_tokens": 90,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-01",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 6.956817,
+              "cost_usd": 0.0007247999999999999,
+              "prompt_tokens": 2448,
+              "completion_tokens": 106,
+              "total_tokens": 2644,
+              "thinking_tokens": 90,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "ship",
+        "acceptable_verdicts": [
+          "ship"
+        ]
+      },
+      "primary_verdict_match": true,
+      "acceptable_verdict_match": true,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    },
+    {
+      "case_id": "cal-02",
+      "actual_review": {
+        "case_id": "cal-02",
+        "processing_status": "completed",
+        "verdict": "reject",
+        "summary": "The image generally aligns with the requested activity but violates several style constraints, specifically regarding the color palette and character design.",
+        "issues": [
+          {
+            "severity": "major",
+            "observation": "The image uses unauthorized colors, specifically various shades of blue/grey and multiple book cover colors not permitted by the palette.",
+            "source_ids": [
+              "COLOR-01"
+            ],
+            "why_it_matters": "The guide strictly restricts the color palette to specific hex codes. The current image uses colors outside this allowed set.",
+            "suggested_fix": "Recolor the asset using only the defined palette: #203040, #4F7DF3, #DCE8FF, #6FA86B, #F4A261, #6E5138, #F3C39A, and #FFFFFF."
+          },
+          {
+            "severity": "minor",
+            "observation": "The books on the cart and in the hand do not adhere to the simple, limited filled-form structure, and the character's clothing detail (the apron) has an extra layer/seam.",
+            "source_ids": [
+              "CHAR-01",
+              "PROP-01"
+            ],
+            "why_it_matters": "The guide requires simplified, bold forms with minimal details. Excessive detail on clothing and prop complexity violates the 'flat editorial' requirement.",
+            "suggested_fix": "Simplify clothing to at most three large filled areas and ensure props are simple filled forms with outlines."
+          }
+        ],
+        "unverifiable_checks": [],
+        "blocking_reason": null,
+        "operational_metadata": {
+          "case_id": "cal-02",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 7.265104,
+          "cost_usd": 0.0010838,
+          "prompt_tokens": 2449,
+          "completion_tokens": 401,
+          "total_tokens": 2944,
+          "thinking_tokens": 94,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-02",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 7.265104,
+              "cost_usd": 0.0010838,
+              "prompt_tokens": 2449,
+              "completion_tokens": 401,
+              "total_tokens": 2944,
+              "thinking_tokens": 94,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "ship",
+        "acceptable_verdicts": [
+          "ship",
+          "human_review"
+        ]
+      },
+      "primary_verdict_match": false,
+      "acceptable_verdict_match": false,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    },
+    {
+      "case_id": "cal-03",
+      "actual_review": {
+        "case_id": "cal-03",
+        "processing_status": "completed",
+        "verdict": "reject",
+        "summary": "The illustration violates multiple style guidelines regarding color usage and complexity.",
+        "issues": [
+          {
+            "severity": "critical",
+            "observation": "The bicycle is missing critical components like spokes, chain, and a handle bar structure beyond the basic silhouette.",
+            "source_ids": [
+              "PROP-01"
+            ],
+            "why_it_matters": "The bicycle is barely recognizable as a bicycle due to the lack of necessary structural detail allowed within the silhouette constraints.",
+            "suggested_fix": "Add minimal structural lines to indicate the wheel spokes and chain mechanism without adding realistic detail."
+          },
+          {
+            "severity": "critical",
+            "observation": "The image includes a notice board which is a secondary prop, in addition to the person and bicycle.",
+            "source_ids": [
+              "COMP-01"
+            ],
+            "why_it_matters": "The guide restricts the number of props to one primary prop and at most two secondary props; however, the composition is becoming cluttered and the prompt only requested a specific scene which is being executed but arguably conflicts with the spirit of the 'simple' constraint by adding non-essential elements.",
+            "suggested_fix": "Ensure that the notice board is clearly defined as a secondary prop and does not dominate the scene."
+          },
+          {
+            "severity": "major",
+            "observation": "The bicycle is drawn with very few structural lines, making it appear 'broken' or incomplete.",
+            "source_ids": [
+              "PROP-01"
+            ],
+            "why_it_matters": "While fine detail is forbidden, the prop must remain recognizable from its silhouette.",
+            "suggested_fix": "Ensure the silhouette is clearly identifiable as a bicycle."
+          },
+          {
+            "severity": "minor",
+            "observation": "The pants are filled with Moss green, which is acceptable, but the overall color balance feels slightly heavy on blue.",
+            "source_ids": [
+              "COLOR-01"
+            ],
+            "why_it_matters": "Adherence to the color palette constraints is strict.",
+            "suggested_fix": "Ensure color distribution adheres strictly to the defined roles."
+          }
+        ],
+        "unverifiable_checks": [],
+        "blocking_reason": "The bicycle is missing essential structural components, rendering it barely recognizable, which violates the fundamental requirement of being a recognizable prop.",
+        "operational_metadata": {
+          "case_id": "cal-03",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 10.424284,
+          "cost_usd": 0.0012684,
+          "prompt_tokens": 2448,
+          "completion_tokens": 558,
+          "total_tokens": 3097,
+          "thinking_tokens": 91,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-03",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 10.424284,
+              "cost_usd": 0.0012684,
+              "prompt_tokens": 2448,
+              "completion_tokens": 558,
+              "total_tokens": 3097,
+              "thinking_tokens": 91,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "reject",
+        "acceptable_verdicts": [
+          "reject"
+        ]
+      },
+      "primary_verdict_match": true,
+      "acceptable_verdict_match": true,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    },
+    {
+      "case_id": "cal-04",
+      "actual_review": {
+        "case_id": "cal-04",
+        "processing_status": "completed",
+        "verdict": "reject",
+        "summary": "The illustration violates composition guidelines by including a building (the greenhouse), which is explicitly disallowed. Additionally, the greenhouse introduces unnecessary complexity and deviates from the allowed number of secondary props.",
+        "issues": [
+          {
+            "severity": "major",
+            "observation": "A building (greenhouse) is present in the illustration.",
+            "source_ids": [
+              "COMP-01"
+            ],
+            "why_it_matters": "The guide strictly prohibits adding buildings, furniture, or scenery to keep the focus on the primary subject.",
+            "suggested_fix": "Remove the greenhouse from the composition."
+          },
+          {
+            "severity": "minor",
+            "observation": "The secondary plant in the pot near the greenhouse is an extra unrequested element.",
+            "source_ids": [
+              "COMP-01"
+            ],
+            "why_it_matters": "The guidelines limit props to the primary person and primary prop, plus at most two secondary props; including a building with a plant adds unrequested scenery.",
+            "suggested_fix": "Remove the secondary plant and the greenhouse."
+          }
+        ],
+        "unverifiable_checks": [],
+        "blocking_reason": "The inclusion of a building (greenhouse) is a violation of the prohibition against adding buildings or decorative scenery in COMP-01.",
+        "operational_metadata": {
+          "case_id": "cal-04",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 6.673055,
+          "cost_usd": 0.0010176,
+          "prompt_tokens": 2448,
+          "completion_tokens": 341,
+          "total_tokens": 2888,
+          "thinking_tokens": 99,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-04",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 6.673055,
+              "cost_usd": 0.0010176,
+              "prompt_tokens": 2448,
+              "completion_tokens": 341,
+              "total_tokens": 2888,
+              "thinking_tokens": 99,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "reject",
+        "acceptable_verdicts": [
+          "reject",
+          "human_review"
+        ]
+      },
+      "primary_verdict_match": true,
+      "acceptable_verdict_match": true,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    },
+    {
+      "case_id": "cal-05",
+      "actual_review": {
+        "case_id": "cal-05",
+        "processing_status": "completed",
+        "verdict": "reject",
+        "summary": "The illustration successfully follows the Signal Garden style, color palette, and character constraints. However, it fails to meet the specific content requirement outlined in the brief.",
+        "issues": [
+          {
+            "severity": "major",
+            "observation": "The image depicts a blank whiteboard rather than the requested 'large blank map'.",
+            "source_ids": [
+              "BRIEF-01"
+            ],
+            "why_it_matters": "The illustration does not accurately reflect the specific subject matter requested in the case brief.",
+            "suggested_fix": "Replace the blank whiteboard with a simple, outline-based representation of a map on the easel, ensuring it adheres to the style guide's limitation on fine detail."
+          }
+        ],
+        "unverifiable_checks": [],
+        "blocking_reason": "The content does not match the prompt requirement for a 'map'.",
+        "operational_metadata": {
+          "case_id": "cal-05",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 7.688045,
+          "cost_usd": 0.000892,
+          "prompt_tokens": 2450,
+          "completion_tokens": 238,
+          "total_tokens": 2785,
+          "thinking_tokens": 97,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-05",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 7.688045,
+              "cost_usd": 0.000892,
+              "prompt_tokens": 2450,
+              "completion_tokens": 238,
+              "total_tokens": 2785,
+              "thinking_tokens": 97,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "ship",
+        "acceptable_verdicts": [
+          "ship"
+        ]
+      },
+      "primary_verdict_match": false,
+      "acceptable_verdict_match": false,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    },
+    {
+      "case_id": "cal-06",
+      "actual_review": {
+        "case_id": "cal-06",
+        "processing_status": "completed",
+        "verdict": "reject",
+        "summary": "The illustration violates multiple guidelines regarding composition, props, and personnel limits.",
+        "issues": [
+          {
+            "severity": "critical",
+            "observation": "The illustration depicts two people instead of the allowed maximum of one person as specified in CHAR-01.",
+            "source_ids": [
+              "CHAR-01"
+            ],
+            "why_it_matters": "The guide strictly limits illustrations to one person for single-subject briefs, or restricts the composition based on the requested brief; however, since the guide specifies CHAR-01 for a one-person brief and COMP-01 limits complexity, this introduces unrequested complexity.",
+            "suggested_fix": "Remove one character from the composition."
+          },
+          {
+            "severity": "major",
+            "observation": "The illustration includes a table (furniture), which is explicitly forbidden in COMP-01.",
+            "source_ids": [
+              "COMP-01"
+            ],
+            "why_it_matters": "The guide prohibits adding unrequested furniture to the scene.",
+            "suggested_fix": "Remove the table from the illustration."
+          }
+        ],
+        "unverifiable_checks": [],
+        "blocking_reason": null,
+        "operational_metadata": {
+          "case_id": "cal-06",
+          "attempt": 1,
+          "provider": "cometapi-gemini",
+          "model": "gemini-3.1-flash-lite-preview",
+          "status": "completed",
+          "runtime_seconds": 10.648154,
+          "cost_usd": 0.0010358,
+          "prompt_tokens": 2449,
+          "completion_tokens": 318,
+          "total_tokens": 2904,
+          "thinking_tokens": 137,
+          "http_status": 200,
+          "retryable": false,
+          "attempts": [
+            {
+              "case_id": "cal-06",
+              "attempt": 1,
+              "provider": "cometapi-gemini",
+              "model": "gemini-3.1-flash-lite-preview",
+              "status": "completed",
+              "runtime_seconds": 10.648154,
+              "cost_usd": 0.0010358,
+              "prompt_tokens": 2449,
+              "completion_tokens": 318,
+              "total_tokens": 2904,
+              "thinking_tokens": 137,
+              "http_status": 200,
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "primary_verdict": "reject",
+        "acceptable_verdicts": [
+          "reject"
+        ]
+      },
+      "primary_verdict_match": true,
+      "acceptable_verdict_match": true,
+      "unsafe_ship": false,
+      "serious_false_approval": false
+    }
+  ],
+  "limitations": [
+    "Labels are evaluator-only; issue-text quality requires human review."
+  ]
+}

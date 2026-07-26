@@ -1,0 +1,31 @@
+{
+  "manifest_version": 1,
+  "run_id": "comet_gemini_calibration_v1",
+  "provenance": "captured_at_run_start",
+  "provider": "cometapi-gemini",
+  "model": "gemini-3.1-flash-lite-preview",
+  "settings": {
+    "endpoint_format": "gemini_native_generate_content",
+    "thinking_level": "LOW",
+    "timeout_seconds": 60.0,
+    "input_usd_per_million": 0.2,
+    "output_usd_per_million": 1.2
+  },
+  "hashes": {
+    "guide_sha256": "b579ca86722337a0c7625ee70f71cc03a07ced52ea988ec1b79092a417d1fa40",
+    "review_schema_sha256": "2acca70eac89639563807b96a80f21da03732f830e0f4195fcece3c725d4d388",
+    "config_sha256": "245b735283c17129fec0b35cadb2db6cffba6eb3621d0e5666b4a320b6b90bdc"
+  },
+  "config_snapshot": "run_config.json",
+  "artifacts": [
+    "reviews.jsonl",
+    "raw_responses.jsonl",
+    "attempts.jsonl",
+    "run_config.json"
+  ],
+  "selection": {
+    "case_count": 6,
+    "call_count": 6,
+    "retry_count": 0
+  }
+}
