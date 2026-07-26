@@ -48,6 +48,24 @@ calibration matches with no unsafe approvals. Its twelve-case frozen batch
 completed in 156.63 seconds for $0.0259532, producing eight `ship` and four
 `reject` verdicts.
 
+## Calibration evidence
+
+The labelled calibration pack makes the decision boundary visible. These are
+evaluator-only labels; `cal-05` accepts either `ship` or `human_review`.
+
+<table>
+  <tr>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-01.png" width="220" alt="cal-01: ship"><br><strong>cal-01</strong><br>ship</td>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-02.png" width="220" alt="cal-02: ship"><br><strong>cal-02</strong><br>ship</td>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-03.png" width="220" alt="cal-03: reject for broken bicycle or parking-arch geometry"><br><strong>cal-03</strong><br>reject · geometry</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-04.png" width="220" alt="cal-04: reject for pants outside the palette"><br><strong>cal-04</strong><br>reject · palette</td>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-05.png" width="220" alt="cal-05: ship or human review"><br><strong>cal-05</strong><br>ship / human review</td>
+    <td align="center"><img src="../demo-task-pack/assets/calibration/cal-06.png" width="220" alt="cal-06: ship"><br><strong>cal-06</strong><br>ship</td>
+  </tr>
+</table>
+
 ## Review evidence
 
 The second half of the frozen batch is a set of unlabelled review cases. The

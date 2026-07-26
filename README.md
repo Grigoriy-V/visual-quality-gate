@@ -76,6 +76,24 @@ are evaluator-only labels: `cal-05` accepts either `ship` or `human_review`.
   </tr>
 </table>
 
+## Review evidence
+
+The frozen review pack remains unlabelled. The recorded model verdicts below
+are examples for inspection, not an automatic quality benchmark.
+
+<table>
+  <tr>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_01.png" width="220" alt="review case 01: reject"><br><strong>rev-01</strong><br>model: reject</td>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_02.png" width="220" alt="review case 02: reject"><br><strong>rev-02</strong><br>model: reject</td>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_03.png" width="220" alt="review case 03: ship"><br><strong>rev-03</strong><br>model: ship</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_04.png" width="220" alt="review case 04: ship"><br><strong>rev-04</strong><br>model: ship</td>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_05.png" width="220" alt="review case 05: ship"><br><strong>rev-05</strong><br>model: ship</td>
+    <td align="center"><img src="demo-task-pack/assets/review/rev_06.png" width="220" alt="review case 06: ship"><br><strong>rev-06</strong><br>model: ship</td>
+  </tr>
+</table>
+
 ## Quality and cost trade-off
 
 The adapter requests structured JSON and records each attempt's runtime, token
